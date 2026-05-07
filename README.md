@@ -1,2 +1,7 @@
-# demo-estudio-juridico-barracas-abogado
-Demo web para Estudio Juridico Barracas - Abogado — diseñada por eterlab.
+# Estudio Juridico Barracas - Abogado
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
